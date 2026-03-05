@@ -42,4 +42,9 @@ nav:
   - Getting Started: getting-started.md
   - Architecture: architecture.md
   - Example: examples.md
+  - API Guides:
+      - Economy API: economy-api.md
+      - Security API: security-api.md
+      - Audit & Observability API: audit-observability-api.md
+      - Federation API: federation-api.md
   - API Reference: api.md
